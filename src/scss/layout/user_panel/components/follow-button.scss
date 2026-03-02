@@ -1,0 +1,26 @@
+.user-follow-button{
+    position: relative;
+    width: max-content;
+    width: 100%;
+    span{
+        position: absolute;
+        pointer-events: none;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        i{
+            margin-right: 7px;
+        }
+        top: 50%; 
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+    input{
+        width: 100%;
+        border: none;
+    }
+    .ajax-progress{
+        display: none;
+    }
+}

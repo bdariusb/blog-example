@@ -1,0 +1,289 @@
+/* 
+** Review modals
+*/
+
+.review-permission-denied, .review-permission {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) !important;
+  visibility: visible;
+  opacity: 1;
+  transition: all 0.3s ease-in-out !important;
+  .modal-content {
+    border: 2px solid $primary;
+    .modal-title {
+      h5 {
+        word-break: break-all;
+      }
+    }
+  }
+  .modal-footer {
+    > * {
+      flex: 0 0 40%;
+    }
+  }
+}
+
+/* 
+** Review form
+*/
+.product-review-form-block {
+  opacity: 1;
+  visibility: visible;
+}
+
+.opacity-toggle {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.product-review-swapoff-wrapper {
+  overflow-x: hidden;
+  padding: 10px 6px;
+  transform: translateX(0%);
+  transition: all 0.3s ease-in-out;
+  > * {
+    transition: all 0.3s ease-in-out;
+    flex: 1 0 100%;
+    will-change: opacity, transform;
+  }
+}
+
+.transform-toggle {
+  transform: translateX(-100%);
+}
+
+.product-learning-tools-wrapper,
+.product-rating-wrapper {
+  .kur-naudojama-priemone__field-priemones-nuotrauka {
+    z-index: -1;
+  }
+}
+
+.learning-tools {
+  margin-top: 30px;
+  .product-learning-tools-wrapper {
+    /* &:nth-child(odd) {
+      padding-right: 20px;
+    }
+    &:nth-child(even) {
+      padding-right: 20px;
+    } */
+    flex: 0 0 48%;
+    position: relative;
+    flex-wrap: wrap;
+    @media screen and (max-width: 600px) {
+      flex: 1 0 100%;
+    }
+    .kur-naudojama-priemone__field-priemones-nuotrauka {
+      img {
+        object-fit: contain;
+        max-height: 160px;
+        width: 100%;
+      }
+    }
+    .visible-label {
+      padding: 20px 10px;
+      width: 100%;
+      box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.29);
+      @media screen and (max-width: 950px) {
+        display: flex;
+        min-height: 90px;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+    input {
+      visibility: hidden;
+    }
+    input:checked ~ .visible-label {
+      box-shadow: inset 0 0 0 3px #2ec4b6;
+      background: #2ec4b67f;
+      transition: all 0.2s ease-in-out;
+    }
+  }
+}
+
+.global-hidden-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  z-index: 1;
+}
+
+.product-rating-wrapper {
+  position: relative;
+  flex: 1 0 20%;
+  h2 {
+    z-index: -1;
+  }
+}
+
+.product-rating {
+  .product-rating-inner {
+    @media screen and (max-width: 835px) {
+      padding: 1.5rem 0 0  !important;
+    }
+  }
+  .product-rating-labels {
+    @media screen and (max-width: 835px) {
+      padding: 0 0 0.5rem !important;
+    }
+    @media screen and (max-width: 700px) {
+      display: none !important;
+    }
+    > * {
+      flex: 1 0 20%;
+      font-size: 12px;
+      text-align: center;
+    }
+  }
+}
+
+.learning-tools,
+.product-rating,
+.product-review,
+.product-review-submit {
+  background: #fff;
+  border: 1px solid #2ec4b6;
+  .learning-tools-inner {
+    border: 1px solid #2ec4b6;
+  }
+  h3 {
+    font-weight: 700;
+    color: #2ec4b6;
+  }
+}
+.product-review {
+  border-top: 0;
+  border-bottom: 0;
+  textarea {
+    border: 1px solid #2ec4b6;
+    border-radius: 0;
+    background: transparent;
+  }
+}
+.product-review-submit {
+  padding: 2em;
+  border-top: 0;
+  .cancel-review {
+    cursor: pointer;
+  }
+  input {
+    width: 260px;
+  }
+}
+
+/* 
+** Fivestar module - Custom stars style
+*/
+
+.fivestar-basic div.fivestar-widget div.hover a,
+.fivestar-basic div.rating div a:hover,
+.fivestar-basic div.fivestar-widget .star,
+.fivestar-basic div.fivestar-widget .star a,
+.fivestar-basic div.fivestar-widget-static .star span.off,
+.fivestar-basic div.fivestar-widget-static .star span.on {
+  background: unset;
+  background-image: unset;
+}
+
+.fivestar-basic div.fivestar-widget-static .star {
+  background-image: unset;
+  background: unset;
+  float: none;
+  width: 17px;
+  height: 17px;
+  overflow: visible;
+  text-indent: 0;
+}
+
+.fivestar-basic {
+  width: 100%;
+}
+
+.fivestar-basic div.fivestar-widget,
+.fivestar-basic div.fivestar-widget-static {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+div.fivestar-widget .cancel a,
+div.fivestar-widget .star a {
+  height: 100px;
+}
+
+.fivestar-basic div.fivestar-widget .star,
+.fivestar-basic div.fivestar-widget-static .star {
+  position: relative;
+  /* display: inline-block; */
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  float: none;
+  overflow: visible;
+  text-indent: 0;
+}
+
+.fivestar-basic div.fivestar-widget .star {
+  flex: 1 0 20%;
+  width: initial;
+  height: 100px;
+}
+
+.fivestar-basic div.fivestar-widget-static .star {
+  margin: 0 5px;
+}
+
+.fivestar-basic div.fivestar-widget .star a,
+.fivestar-basic div.fivestar-widget-static .star span {
+  position: relative;
+  color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.fivestar-basic div.fivestar-widget .star a:after,
+.fivestar-basic div.fivestar-widget-static .star span:after {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 100;
+  content: "\f005";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #2ec4b6;
+}
+
+.fivestar-basic div.fivestar-widget .star a:after {
+  font-size: 4em;
+}
+
+.fivestar-basic div.fivestar-widget-static .star span:after {
+  font-size: 1.25em;
+}
+
+.rating {
+  .fivestar-basic div.fivestar-widget-static .star span:after {
+    font-size: 0.88em;
+  }
+  .fivestar-basic div.fivestar-widget-static .star {
+    margin: 0 2px 2px;
+  }
+  .fivestar-basic div.fivestar-widget-static .star:last-child {
+    margin-right: 0;
+  }
+}
+
+.fivestar-basic div.fivestar-widget .hover a:after,
+.fivestar-basic div.fivestar-widget .on a:after,
+.fivestar-basic div.fivestar-widget-static .star .on:after {
+  font-weight: 900;
+}

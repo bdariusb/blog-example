@@ -1,0 +1,93 @@
+.help-center-block {
+  background-color: $white;
+  padding: 40px;
+  box-shadow: 0px 1px 6px #00000045;
+  @media screen and (max-width: 780px) {
+    padding: 20px 10px;
+  }
+  .help-center-header {
+    margin-left: 1rem;
+    h1 {
+      font-size: 26px;
+      font-weight: 900;
+      color: $primary;
+    }
+  }
+  .help-center-list {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    .box-wrapper {
+      flex: 0 0 33%;
+      display: flex;
+      @media screen and (max-width: 991px) {
+        flex: 0 0 50%;
+      }
+      @media screen and (max-width: 780px) {
+        flex: 0 0 100%;
+      }
+      .box-item {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        border: 1px solid #ddd;
+        padding: 15px 30px 30px 30px;
+        width: 100%;
+        .icon {
+          i {
+            font-size: 30px;
+            color: $primary;
+          }
+        }
+        .title {
+          margin-top: 15px;
+          h1 {
+            font-size: 20px;
+            font-weight: 700;
+            color: $black;
+          }
+        }
+        .sumary {
+          p {
+            font-size: 14px;
+            margin-bottom: 0;
+          }
+        }
+        .more {
+          margin-top: 15px;
+          a {
+            margin: 0 auto;
+            font-size: 14px;
+            min-width: 90px;
+          }
+        }
+      }
+
+      .custom-box {
+        @supports(background-image: url("/themes/custom/tabularasa/build/assets/images/optimized/flowers-mobile.webp")){
+          background-image: url("/themes/custom/tabularasa/build/assets/images/optimized/flowers-mobile.webp");
+        }
+        background-image: url("/themes/custom/tabularasa/build/assets/images/flowers-mobile.png");
+        background-repeat: no-repeat;
+        background-position: center bottom;
+        background-size: contain;
+        &:before {
+          content: "";
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          width: 96%;
+          height: 92%;
+          border: 1px solid $white;
+          padding: 0.5rem;
+          z-index: 0;
+        }
+        .custom-box-content {
+          z-index: 1;
+        }
+      }
+    }
+  }
+}

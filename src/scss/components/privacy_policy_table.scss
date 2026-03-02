@@ -1,0 +1,23 @@
+.pagalbos-centras__body {
+  table {
+    max-height: 1250px !important;
+    tbody {
+      tr {
+        td {
+          height: 50px !important;
+          p {
+            margin-bottom: 0;
+          }
+          ul {
+            margin-bottom: 0 !important;
+            li {
+              p {
+                margin-bottom: 3px !important;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

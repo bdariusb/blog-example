@@ -1,0 +1,30 @@
+.ui-accordion .ui-accordion-header {
+  border: 0;
+  margin-top: 8px;
+  background: #f3f3f3;
+}
+
+.ui-state-active,
+.ui-widget-content .ui-state-active,
+.ui-widget-header .ui-state-active,
+a.ui-button:active,
+.ui-button:active,
+.ui-button.ui-state-active:hover {
+  background: $primary !important;
+  border: 1px solid $primary;
+}
+
+.ui-accordion .ui-accordion-content {
+  > div {
+    outline: 0 !important;
+  }
+}
+
+.ui-accordion .ui-accordion-header, .ui-state-hover  {
+  outline: 0 !important;
+}
+
+.ui-accordion .ui-accordion-content {
+  padding: 0.5em 1.5em;
+}
+

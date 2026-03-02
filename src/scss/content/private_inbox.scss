@@ -1,0 +1,148 @@
+.user-block-information {
+  .private-message-inbox {
+    width: 100%;
+    background-color: $white;
+    box-shadow: 0px 1px 6px #00000045;
+    padding: 25px 60px 60px 60px;
+    margin-top: 30px;
+    position: relative;
+    @media screen and (max-width: 1280px) {
+      width: 100%;
+    }
+    @media screen and (max-width: 530px) {
+      padding: 25px;
+    }
+    .inbox-header {
+      .inbox-settings {
+        h1 {
+          font-size: 22px;
+          font-weight: 900;
+          color: $primary;
+          margin-top: 10px;
+          margin-top: 0;
+        }
+      }
+      .unread-messages-block {
+        margin-bottom: 30px;
+        @media screen and (max-width: 530px) {
+          margin-bottom: 60px;
+        }
+        p {
+          font-size: 13px;
+          .views-element-container {
+            display: inline-block;
+          }
+        }
+        form{
+          @media screen and (max-width: 530px) {
+            padding-top: 40px;
+          }
+        }
+      }
+    }
+    .custom-submit-button {
+      position: absolute;
+      top: 25px;
+      right: 60px;
+      font-size: 14px;
+      color: $black;
+      height: 30px;
+      line-height: 14px;
+      padding-right: 50px;
+      padding-left: 50px;
+      font-weight: 600;
+      background-color: $white;
+      &:hover {
+        background-color: $primary;
+      }
+      @media screen and (max-width: 530px) {
+        left: 25px;
+        top: 90px;
+      }
+    }
+    .single-message {
+      border: 1px solid $primary;
+      border-radius: 3px;
+      padding: 7px 20px;
+      margin-bottom: 10px;
+      max-width: 100%;
+      a {
+        text-decoration: none;
+        color: $black;
+        p {
+          margin-bottom: 0;
+          font-size: 14px;
+        }
+        .single-message-checkbox {
+          width: 20px;
+          .form-check {
+            margin-bottom: 0;
+            input {
+              @media screen and (max-width: 780px) {
+                margin-top: 25px;
+              }
+            }
+          }
+        }
+        .single-message-info {
+          display: flex;
+          flex-direction: row;
+          margin-left: 1.25rem;
+          @media screen and (max-width: 780px) {
+            flex-direction: column;
+          }
+          .message-author {
+            width: 25%;
+            @media screen and (max-width: 780px) {
+              width: 100%;
+            }
+            p {
+              font-weight: 700;
+            }
+          }
+          .message-subject {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 25%;
+            @media screen and (max-width: 780px) {
+              width: 100%;
+            }
+            p {
+              font-weight: 700;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              white-space: nowrap;
+            }
+          }
+          .message-content {
+            width: 50%;
+            @media screen and (max-width: 780px) {
+              width: 100%;
+            }
+            p {
+              color: #00000045;
+              font-weight: 700;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              white-space: nowrap;
+            }
+          }
+        }
+      }
+    }
+    .read {
+      .single-message-info {
+        .message-author {
+          p {
+            color: #00000045;
+          }
+        }
+        .message-subject{
+          p{
+            color: #00000045;
+          }
+        }
+      }
+    }
+  }
+}

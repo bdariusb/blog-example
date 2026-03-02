@@ -1,0 +1,57 @@
+.welcome-page-block {
+  width: 100%;
+  margin: 0 auto;
+  background-color: $white;
+  box-shadow: 0px 1px 6px #00000045;
+  padding: 45px 30px 70px 65px;
+  @media screen and (max-width:780px){
+      width: 100%;
+      padding: 30px ;
+  }
+  h1 {
+    color: $primary;
+    font-size: 25px;
+    margin-bottom: 35px;
+    font-weight: 900;
+  }
+  p {
+    font-size: 16px;
+    margin-bottom: 18px;
+  }
+  .font-size-13{
+      font-size: 13px;
+  }
+  .become-teacher-a {
+    color: $primary;
+  }
+  a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .color-black{
+    color:$black;
+  }
+  .welcome-page-links {
+    margin-top: 20px;
+    a {
+      border-bottom: 1px solid $primary;
+      &:nth-child(2){
+          margin-left: 15px;
+      }
+    }
+  }
+}
+.welcome-page-ad{
+    width: 100%;
+    margin:0 auto;
+    margin-bottom: 40px;
+    @media screen and (max-width:780px){
+        width: 100%;
+    }
+/*     max-height: 100px; */
+    img{
+        width: 100%;
+        height: 100%;
+    }
+}

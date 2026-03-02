@@ -1,0 +1,152 @@
+.user-profile-block {
+  display: flex;
+  flex-direction: row;
+  margin: 0 auto;
+  max-width: 100%;
+
+  @media screen and (max-width: 991px) {
+    flex-direction: column;
+  }
+  .profile-info {
+    flex: 1;
+    margin-left: 1.25rem;
+    @media screen and (max-width: 991px) {
+      margin-left: 0;
+      width: 100%;
+      z-index: 1;
+    }
+    .user-block-information {
+      .user-profile-information {
+        margin-top: 30px;
+        background-color: $white;
+        box-shadow: 0px 1px 6px #00000045;
+        padding: 25px 190px 70px 60px;
+        @media screen and (max-width: 1200px) {
+          padding: 25px 60px 70px 60px;
+        }
+        @media screen and (max-width: 500px) {
+          padding: 25px 20px;
+        }
+        position: relative;
+        h4 {
+          color: $primary;
+          font-size: 22px;
+          font-weight: 900;
+          margin-bottom: 50px;
+        }
+        .form-item {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          margin: 0;
+          @media screen and (max-width: 670px) {
+            flex-direction: column;
+            align-items: flex-start;
+          }
+          label {
+            width: 135px;
+            margin-bottom: 0;
+            color: $primary;
+            font-weight: 600;
+            font-size: 14px;
+          }
+          input,
+          select {
+            width: 354px;
+            color: $black;
+            font-weight: 600;
+            font-size: 14px;
+            margin: 15px 0;
+            @media screen and (max-width: 500px) {
+              width: 100%;
+            }
+          }
+          #edit-profile-image {
+            display: none;
+          }
+
+          .field-is-not-valid {
+            border-color: #ff0000;
+            margin-bottom: 0px;
+          }
+          @media screen and (max-width: 670px) {
+            #edit-profile-image--label {
+              margin-bottom: 25px;
+            }
+          }
+        }
+        .field-error-text {
+          text-align: right;
+          font-size: 11px;
+          color: $black;
+          margin-bottom: 5px;
+          margin-top: 5px;
+        }
+        .form-item-name {
+          margin-top: 20px;
+        }
+        .form-submit {
+          width: 159px;
+        }
+        #profile-picture {
+          display: flex;
+          align-items: center;
+          @media screen and (max-width:400px)
+          {
+            flex-direction: column;
+          }
+          ul{
+            display: none;
+          }
+          [role="contentinfo"]{
+            display: none;
+          }
+          p {
+            font-size: 14px;
+            color: $primary;
+            margin-bottom: 0;
+            margin-right: 15px;
+            font-weight: 600;
+          }
+          img {
+            width: 70px;
+            height: 70px;
+            border-radius: 100%;
+            margin-right: 15px;
+            @media screen and (max-width:400px)
+            {
+              margin-top: 15px;
+              margin-bottom: 15px;
+            }
+          }
+
+          .form-item-profile-image {
+            display: flex;
+            flex-direction: column;
+            label {
+              border-bottom: 1px solid $primary;
+              width: -moz-fit-content;
+              width: fit-content;
+              margin-bottom: 0;
+            }
+            input{
+              color:$white;
+              max-width: 110px;
+            }
+          }
+
+          .form-file {
+            display: none;
+          }
+          @media screen and (max-width: 670px) {
+            top: 125px;
+            left: 70px;
+          }
+          @media screen and (max-width: 500px) {
+            left: 30px;
+          }
+        }
+      }
+    }
+  }
+}

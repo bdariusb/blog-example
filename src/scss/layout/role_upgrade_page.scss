@@ -1,0 +1,63 @@
+.role-upgrade-block {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: $white;
+  box-shadow: 0px 1px 6px #00000045;
+  padding: 25px 8%;
+  .role-upgrade-block-header {
+    h1 {
+      color: $primary;
+      font-size: 22px;
+      font-weight: 900;
+      margin-bottom: 35px;
+    }
+  }
+  .role-upgrade-form {
+    input,
+    select {
+      border-color: $primary;
+    }
+    label {
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .form-item{
+      margin-bottom: 10px;
+    }
+    .field-error-text{
+      margin-bottom: 10px;
+      font-size: 12px;
+    }
+    .field-is-not-valid{
+      border-color:red;
+    }
+  }
+  .form-item-date-year,
+  .form-item-date-month,
+  .form-item-date-day {
+    width: 90px;
+    display: inline-block;
+    label {
+      width: 150px;
+    }
+  }
+  .form-item-date-month {
+    margin: 0 10px;
+  }
+
+  .form-submit {
+    width: 159px;
+  }
+}
+.role-upgrade-ad {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  margin-bottom: 40px;
+  margin-top: 10px;
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}

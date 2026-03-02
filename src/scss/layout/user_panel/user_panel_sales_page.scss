@@ -1,0 +1,79 @@
+.user-block-information {
+  .sales-statistics-block {
+    width: 100%;
+    background-color: $white;
+    box-shadow: 0px 1px 6px #00000045;
+    margin-top: 30px;
+    padding: 2rem;
+    @media screen and (max-width: 1270px) 
+    {
+        width: 100%;
+    }
+    @media screen and (max-width: 760px) 
+    {
+        padding:25px 25px 60px 25px;
+    }
+    .sales-statistics-header {
+      h1 {
+        font-size: 22px;
+        font-weight: 900;
+        color: $primary;
+      }
+    }
+    .statistics-table {
+      margin-top: 40px;
+      @media screen and (max-width: 1270px) 
+      {
+          overflow-y: scroll;
+      }
+      table {
+        margin-bottom: 0;
+
+        thead {
+          tr {
+            background-color: $primary;
+            th {
+              color: $white;
+              font-size: 13px;
+              font-weight: 500;
+              border: none;
+            }
+            .title {
+              width: 160px;
+            }
+            .rating{
+                min-width: 120px;
+            }
+          }
+        }
+        tbody {
+          tr {
+            td,
+            th {
+              color: $black;
+              font-size: 13px;
+              font-weight: 500;
+              border: none;
+            }
+            .title {
+              width: 160px;
+              max-width: 160px;
+              text-overflow: ellipsis;
+              white-space: nowrap;
+              overflow: hidden;
+            }
+            .rating{
+                min-width: 120px;
+            }
+            &:nth-child(1n) {
+              background-color: #2ec4b680;
+            }
+            &:nth-child(2n) {
+              background-color: #2ec4b633;
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+.favorite-users-block {
+  background-color: $white;
+  max-width: 100%;
+  margin-top: 30px;
+  box-shadow: 0px 1px 6px #3f040445;
+  padding: 2rem;
+  @media screen and (max-width: 1120px) {
+    padding-right: 50px;
+  }
+  @media screen and (max-width: 680px) {
+    padding: 25px;
+  }
+  .favorite-users-header {
+    h1 {
+      font-size: 22px;
+      color: $primary;
+      margin-bottom: 15px;
+      font-weight: 900;
+    }
+    p {
+      font-size: 12px;
+      margin-bottom: 30px;
+    }
+  }
+  .favorite-users-cards {
+    .number-of-items {
+      font-size: 14px;
+    }
+    .favorite-user-single-card {
+      display: flex;
+      margin-top: 30px;
+      @media screen and (max-width: 680px) {
+        flex-direction: column;
+        align-items: center;
+      }
+      .photo-block {
+        width: 144px;
+        height: 140px;
+        margin-right: 1.25rem;
+        @media screen and (max-width: 680px) {
+          margin-right: 0;
+        }
+        img {
+          width: 100%;
+          height: 100%;
+          border-radius: 50%;
+        }
+      }
+      .information-block {
+        max-width: 210px;
+        max-height: 140px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        p {
+          margin-bottom: 0px;
+        }
+        .name {
+          @media screen and (max-width: 680px) {
+            margin-top: 10px;
+          }
+          a {
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            color: $black;
+          }
+        }
+        .followers-count {
+          @media screen and (max-width: 680px) {
+            margin-top: 10px;
+          }
+          p {
+            font-size: 14px;
+            font-weight: 700;
+          }
+        }
+        .uploaded-files-count {
+          @media screen and (max-width: 680px) {
+            margin-top: 10px;
+          }
+          p {
+            font-size: 10px;
+          }
+        }
+        .rating {
+          @media screen and (max-width: 680px) {
+            margin-top: 10px;
+          }
+          i {
+            color: $primary;
+          }
+          span {
+            font-size: 10px;
+            margin-left: 5px;
+            position: relative;
+            bottom: 3px;
+          }
+        }
+      }
+      .actions-block {
+        max-width: 185px;
+        margin-left: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        @media screen and (max-width: 680px) {
+          justify-content: flex-start;
+          margin-left: 0;
+        }
+        .information-check {
+          margin-bottom: 40px;
+          display: flex;
+          @media screen and (max-width: 680px) {
+            margin-top: 10px;
+            margin-bottom: 15px;
+          }
+          .flag{
+            min-width: none;
+            width: -moz-fit-content;
+            width: fit-content;
+            margin-right: 7px;
+          }
+          p {
+            font-size: 13px;
+            margin-bottom: 0;
+            font-weight: 600;
+          }
+        }
+        .unfollow-wrapper{
+          .flag {
+            width: 100%;
+            min-width: 180px;
+            @media (min-width: 992px) and (max-width: 1060px) {
+              min-width: 120px;
+            }
+            a {
+              width: 100%;
+              i {
+                margin-right: 7px;
+              }
+            }
+            .btn-outline-primary {
+              border: 1px solid $primary;
+            }
+          }
+        }
+        .js-flag-message{
+          display: none;
+        }
+      }
+    }
+  }
+  .pagination {
+    margin-bottom: 0px;
+    margin-top: 30px;
+  }
+  .ajax-progress-throbber {
+    display: none;
+  }
+}

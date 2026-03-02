@@ -1,0 +1,54 @@
+.duk-block {
+  width: 840px;
+  margin: 0 auto;
+  @media screen and (max-width: 991px) {
+    width: 100%;
+  }
+  .duk-info {
+    background-color: $white;
+    box-shadow: 0px 1px 6px #00000045;
+    padding: 30px 60px 40px 60px;
+    margin-top: 30px;
+    @media screen and (max-width: 500px) {
+        padding: 30px;
+      }
+    .duk-header {
+      h1 {
+        font-size: 22px;
+        color: $primary;
+        font-weight: 900;
+      }
+      p {
+        font-size: 14px;
+        margin-top: 15px;
+        a {
+          font-weight: 700;
+        }
+      }
+    }
+    .duk-body {
+      margin-top: 40px;
+      .card {
+        h5 {
+          color: $black;
+          font-size: 14px;
+          span {
+            cursor: pointer;
+            padding-left: 0;
+            text-align: left;
+            color: $black;
+            &::first-letter {
+              text-transform: uppercase;
+            }
+          }
+        }
+      }
+    }
+  }
+  .ad{
+      width: 100%;
+      img{
+          width: 100%;
+      }
+  }
+}

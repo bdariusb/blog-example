@@ -1,0 +1,69 @@
+.payment-validation-block {
+  margin: 0 auto;
+  width: 800px;
+  padding: 50px 70px 70px 70px;
+  background: $white;
+  box-shadow: 0px 1px 6px #00000045;
+  @media screen and (max-width:900px)
+  {
+      width: 100%;
+  }
+  @media screen and (max-width:500px)
+  {
+    padding: 50px 20px 30px 20px;
+  }
+  h1{
+      font-size: 25px;
+      font-weight: 900;
+      margin-bottom: 30px;
+      color:$primary;
+      text-align: center;
+  }
+  .content-wrapper {
+    border: 1px solid $primary;
+    padding: 40px;
+    .payment-text {
+      text-align: center;
+      h2 {
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        i {
+          margin-right: 7px;
+          color: $primary;
+        }
+      }
+      p {
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+    }
+    .useful-links {
+      margin-top: 15px;
+      display: flex;
+      justify-content: space-evenly;
+      @media screen and (max-width:500px)
+      {
+          flex-direction: column;
+      }
+      a {
+        font-size: 14px;
+        @media screen and (max-width:500px)
+        {
+            margin-bottom: 10px;
+        }
+        i {
+          margin-right: 7px;
+        }
+        &:nth-child(2) {
+          &:hover {
+            color: $white!important;
+            i {
+              color: $white!important;
+            }
+          }
+        }
+      }
+    }
+  }
+}

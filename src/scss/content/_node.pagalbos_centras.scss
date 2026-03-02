@@ -1,0 +1,33 @@
+.node-pagalbos-centras-block{
+    background-color: $white;
+    box-shadow: 0px 1px 6px #00000045;
+    padding:30px;
+    overflow-wrap: break-word;
+    @media screen and (max-width: 779px){
+        padding: 30px 10px;
+    }
+    .node-header{
+        margin-bottom: 15px;
+        h1{
+            font-size: 22px;
+            font-weight: 900;
+            color:$primary;
+        }
+    }
+    .node-content{
+        p{
+            font-size: 14px;
+        }
+    }
+}
+
+@media screen and (max-width: 779px){
+    .CookieDeclaration table.CookieDeclarationTable tr td:nth-child(n+5), .CookieDeclaration table.CookieDeclarationTable tr th:nth-child(n+5), .CookieDeclaration table.CookieDeclarationTable colgroup col:nth-child(n+5) {
+        display: none;
+    }
+  }
+  
+  .CookieDeclarationTableHeader,
+  .CookieDeclarationTableCell {
+    font-size: 11px;
+  }

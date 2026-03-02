@@ -1,0 +1,60 @@
+.contact-message-pranesti-apie-pazeidima-form {
+  .form-checkboxes {
+    .form-check {
+      padding: 0;
+      margin: 1rem 0;
+      input {
+        display: none;
+        &:checked + label:before {
+          color: $primary;
+        }
+      }
+      label {
+        cursor: pointer;
+        position: relative;
+        padding-left: 1.75rem;
+        &:before {
+          font-family: "Font Awesome 6 Free";
+          font-weight: 900;
+          content: "\f058";
+          margin-right: 8px;
+          color: #2EC4B67F;
+          position: absolute;
+          top: 50%;
+          left: 0;
+          transform: translateY(-50%);
+        }
+      }
+    }
+  }
+
+  .form-item-field-priemones-pavadinimas-0-value {
+    display: none;
+  }
+
+  .form-item-field-kita-priezastis-0-value {
+    border-bottom: 1px solid $primary;
+    label,
+    [data-drupal-selector="edit-field-kita-priezastis-0-value"] {
+      display: none;
+    }
+    [data-drupal-selector="edit-field-kita-priezastis-0-value"] {
+      margin-bottom: 1rem;
+    }
+  }
+  [data-drupal-selector="edit-preview"] {
+    display: none;
+  }
+  input[type="submit"] {
+    width: 100%;
+  }
+  input[type="email"] {
+    border: 1px solid $primary;
+  }
+
+  .toggle-form-validation {
+    cursor: pointer !important;
+    opacity: 1 !important;
+    pointer-events: all !important;
+  }
+}

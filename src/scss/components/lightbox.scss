@@ -1,0 +1,14 @@
+#lightbox{
+    position: fixed;
+    top: 50% !important;
+    transform: translateY(-50%);
+    .lb-outerContainer {
+       /*  max-width: 800px;
+        width: 100% !important;
+        height: 100% !important; */
+        .lb-image {
+            /* width: 100% !important;
+            height: auto !important; */
+        }
+    }
+}

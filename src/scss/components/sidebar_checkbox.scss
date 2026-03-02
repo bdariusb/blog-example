@@ -1,0 +1,299 @@
+.filter-block,
+.login-container,
+.register-container,
+.user-shop-edit-form-modal,
+#pills-parametrai,
+.form-item-free-product,
+.form-item-rules,
+#edit-free-product,
+.favorite-users-block {
+  input[type="checkbox"],
+  input[type="radio"] {
+    display: none;
+  }
+
+  label div {
+    width: 14px;
+    height: 14px;
+    display: inline-block;
+    border: 2px solid #2ec4b67f;
+    text-align: center;
+    line-height: 10px;
+    margin-right: 6px;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+
+  label {
+    i {
+      font-size: 9px;
+      opacity: 0;
+      color: #2ec4b67f;
+    }
+    span {
+      vertical-align: middle;
+    }
+  }
+  label[type="checkbox"]:hover div {
+    background: #16a085;
+  }
+  input[type="checkbox"]:checked + label i {
+    opacity: 1;
+  }
+  input[type="checkbox"]:checked + label div {
+    background: #ffffff;
+  }
+}
+
+.selected--klase,
+.selected--kategorijos,
+.selected--priemones,
+.selected--kompetencijos {
+  span {
+    i {
+      pointer-events: none;
+    }
+  }
+}
+
+.facets-widget-checkbox,
+.facets-widget-links {
+  > ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  .facet-item {
+    label {
+      font-size: 14px;
+      color: #000;
+      margin-bottom: 0;
+      line-height: 1;
+      font-weight: 600;
+      display: block;
+      cursor: pointer;
+      span {
+        vertical-align: middle;
+      }
+    }
+  }
+}
+
+.block--klase {
+  .facets-widget-checkbox {
+    > ul {
+      column-count: 2;
+    }
+  }
+}
+
+.block--kategorija {
+  .facets-widget-checkbox {
+    > ul {
+      > li {
+        position: relative;
+        padding: 6px 0;
+        &:after {
+          font-family: "Font Awesome 6 Free";
+          font-weight: 900;
+          content: "\f054";
+          position: absolute;
+          right: 0;
+          font-size: 0.6em;
+          top: 8px;
+        }
+      }
+    }
+  }
+  .facets-widget- {
+    > ul {
+      > li {
+        padding: 8px 0;
+      }
+    }
+  }
+  .facet-item--expanded {
+    > label {
+      color: #16a085;
+    }
+  }
+  .facet-item--active-trail > div > ul > li {
+    input:checked + label {
+      color: #16a085;
+    }
+  }
+}
+
+.block--priemones {
+  .facets-widget-checkbox {
+    > ul {
+      > li {
+        position: relative;
+        padding: 6px 0;
+      }
+    }
+  }
+}
+
+.facets-widget- {
+  > ul {
+    list-style-type: none;
+    padding: 0 1.5em;
+  }
+}
+
+.block--klase,
+.block--kategorija,
+.block--priemones {
+  margin-top: 3em;
+  h2 {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #2ec4b6 !important;
+  }
+}
+
+/* .block--kategorija {
+  .facets-widget- {
+    display: none
+  }
+  .is-active ~ .facets-widget- {
+    display: block !important;
+  }
+  ul li input:checked ~ .facets-widget- {
+    display: block !important;
+  }
+} */
+
+/* Exposed */
+#views-exposed-form-produktu-katalogas-block-1,
+#views-exposed-form-produktu-katalogas-blokas,
+#views-exposed-form--produktu-katalogas-puslapis-block-1 {
+  fieldset {
+    background-color: unset;
+    border: 0;
+    legend {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #2ec4b6;
+    }
+    .card-header {
+      padding: 0;
+      background-color: unset;
+      border-bottom: 0;
+    }
+    .card-body {
+      padding: 0;
+      input:checked + label:before {
+        content: "\f14a";
+        color: rgba(46, 196, 181, 1);
+      }
+      label {
+        font-size: 0.875rem;
+        color: #4c4c4c;
+        margin-bottom: 0;
+        line-height: 1.2;
+        font-weight: 400;
+        display: block;
+        padding: 0.5rem 0;
+        padding-right: 1.25rem;
+        cursor: pointer;
+        &:before {
+          font-family: "Font Awesome 6 Free";
+          //font: var(--fa-font-solid);
+          content: "\f0c8";
+          color: rgba(46, 196, 181, 0.4);
+          margin-right: 6px;
+          font-size: 0.95rem;
+          vertical-align: top;
+        }
+      }
+      ul {
+        list-style-type: none;
+        padding-left: 0.4em;
+      }
+      > div > .form-checkboxes > ul {
+        padding: 0;
+        margin-bottom: 0;
+      }
+      .form-check {
+        padding: 0;
+      }
+    }
+  }
+  /* Klase */
+  #edit-field-klase--2--wrapper,
+  [data-drupal-selector="edit-field-klase"] {
+    > div > .form-checkboxes {
+      column-count: 2;
+    }
+  }
+  /* Kategorija */
+  #edit-field-kategorija--2--wrapper,
+  [data-drupal-selector="edit-field-kategorija"] {
+    > div > div > div ul li {
+      position: relative;
+      /* &:after {
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        content: attr(data-before);
+        position: absolute;
+        right: 0;
+        font-size: 0.6em;
+        top: 8px;
+      } */
+      .icon-has-sub-items {
+        position: absolute;
+        top: 7px;
+        right: 0;
+        font-size: 0.6rem;
+        pointer-events: none;
+      }
+      ul {
+        border-left: 1px solid rgba(0, 0, 0, 0.3);
+      }
+    }
+    > div > div > div > ul ul {
+      display: none;
+    }
+    input:checked + label {
+      color: #16a085;
+    }
+    .card-body {
+      label {
+        &:before {
+          content: none;
+        }
+      }
+      input:checked + label:before {
+        content: none;
+      }
+    }
+  }
+  .form-item-sort-bef-combine,
+  [data-drupal-selector="edit-reset"],
+  [data-drupal-selector="edit-reset-produktu-katalogas-2"] {
+    display: none;
+  }
+}
+
+.block--exposed-filter-produktu-katalogas,
+#views-exposed-form-produktu-katalogas-block-1,
+#views-exposed-form-produktu-katalogas-blokas,
+#views-exposed-form--produktu-katalogas-puslapis-block-1 {
+  .js-form-item-search-api-fulltext,
+  .js-form-item-paieskos-raktazodis,
+  #view-search-counter {
+    display: none;
+  }
+}
+
+.header-search-info {
+  display: none;
+  /* transition: all .2s ease-in-out; */
+}
+
+.product-sorter-options {
+  span {
+    cursor: pointer;
+  }
+}

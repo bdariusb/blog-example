@@ -1,0 +1,11 @@
+// Blog app: apply styles from scss directory (standalone, no Bootstrap).
+// -----------------------------------------------------------------------------
+@import 'base/variables';
+$white: #fff;
+$black: #000;
+@import 'base/elements';
+@import 'base/helpers';
+@import 'base/mixins';
+@import 'components/global_styles';
+@import 'layout/front_page.content';
+@import 'layout/pagination/custom-pagination';

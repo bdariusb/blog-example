@@ -1,0 +1,134 @@
+// Global elements styling, e.g. for headings, buttons, links, etc.
+// -----------------------------------------------------------------------------
+
+html,
+body,
+.dialog-off-canvas-main-canvas {
+  /* height: 100%; */
+}
+
+fieldset {
+  background-color: unset !important;
+}
+
+.field-error-text {
+  .placeholder {
+    background-color: initial;
+    opacity: 1;
+    font-weight: 600;
+  }
+}
+
+/* 
+** Custom scrollbar style
+*/
+
+/* Works on Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2ec4b6 #f7f3f2;
+  scrollbar-color: linear-gradient(
+      180deg,
+      rgba(46 196 182 / 100%) 30%,
+      rgba(36 155 144 / 100%) 100%
+    )
+    #f7f3f2;
+}
+
+/* Works on Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #f7f3f2;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgb(46 196 182);
+  background: linear-gradient(
+    180deg,
+    rgba(46 196 182 / 100%) 30%,
+    rgba(36 155 144 / 100%) 100%
+  );
+  -webkit-background-clip: padding-box;
+  background-clip: padding-box;
+  border: 1px solid #f7f3f2;
+  border-radius: 20px;
+}
+
+.highlighted-background {
+  background: $primary;
+  border-radius: 6px;
+  padding: 0 0.25rem;
+  color: #fff;
+  vertical-align: top !important;
+}
+
+/* Custom ad banners */
+.banner-desktop-big,
+.banner-desktop,
+.banner-tablet,
+.banner-mobile {
+  margin: auto;
+  img {
+    max-height: initial !important;
+  }
+}
+
+.banner-desktop-big {
+  max-width: 1200px;
+  @media screen and (max-width: 1199px) {
+    display: none;
+  }
+}
+
+.banner-desktop {
+  max-width: 1296px;
+  @media screen and (max-width: 1199px) {
+    display: none;
+  }
+}
+.banner-tablet {
+  display: none;
+  max-width: 800px;
+  @media screen and (min-width: 768px) and (max-width: 1198px) {
+    display: block;
+  }
+}
+.banner-mobile {
+  display: none;
+  max-width: 300px;
+  @media screen and (max-width: 767px) {
+    display: block;
+  }
+}
+
+/* Klaro consent */
+.klaro .cookie-modal .cm-modal.cm-klaro {
+  background-color: #fff;
+  .cm-header,
+  .cm-body {
+    * {
+      color: #444;
+    }
+  }
+}
+
+.klaro .cookie-modal .cm-list-input:checked + .cm-list-label .slider,
+.klaro .context-notice .cm-list-input:checked + .cm-list-label .slider,
+.klaro .cookie-notice .cm-list-input:checked + .cm-list-label .slider {
+  background-color: $primary;
+}
+
+.klaro .cookie-modal .cm-btn.cm-btn-success,
+.klaro .context-notice .cm-btn.cm-btn-success,
+.klaro .cookie-notice .cm-btn.cm-btn-success {
+  background-color: $primary;
+}
+
+.klaro .cookie-modal .cm-btn,
+.klaro .context-notice .cm-btn,
+.klaro .cookie-notice .cm-btn {
+  color: $white;
+}

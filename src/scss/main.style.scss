@@ -1,0 +1,76 @@
+// Base
+// -----------------------------------------------------------------------------
+@import "bootstrap";
+
+// Overriding Bootstrap components
+// -----------------------------------------------------------------------------
+@import "./base/elements";
+@import "./base/functions";
+@import "./base/helpers";
+@import "./base/typography";
+
+// Other
+// -----------------------------------------------------------------------------
+//@import "../assets/fonts/fontawesome-6/scss/fontawesome.scss";
+//@import "../assets/fonts/fontawesome-6/scss/brands.scss";
+//@import "../assets/fonts/fontawesome-6/scss/solid.scss";
+
+// Layout
+// -----------------------------------------------------------------------------
+@import "layout/redesign/front_page_redesign";
+//@import "layout/page.header";
+@import "layout/front_page.content";
+@import "layout/custom_modals.scss";
+//@import "layout/sidebar_slideout.scss";
+@import "layout/register_page.scss";
+@import "layout/login_page.scss";
+@import "layout/role_upgrade_page.scss";
+@import "layout/contacts_page.scss";
+@import "layout/user_password_pages.scss";
+@import "layout/registration_success_page.scss";
+///User panel
+@import "layout/user_panel/user_shop.scss";
+@import "layout/user_panel/welcome_page.scss";
+@import "layout/user_panel/user_profile_edit.scss";
+@import "layout/user_panel/user_shop_info.scss";
+@import "layout/user_panel/product_new_form.scss";
+@import "layout/user_panel/favorite_users_page.scss";
+@import "layout/user_panel/favorite_products_page.scss";
+@import "layout/user_panel/user_purchases.scss";
+@import "layout/user_panel/user_panel_sales_page.scss";
+@import "layout/user_panel/user-comments.scss";
+/////User panel components
+@import "layout/user_panel/components/user_profile_side_menu.scss";
+@import "layout/user_panel/components/user_profile_ad.scss";
+@import "layout/user_panel/components/user_shop_edit_form_modal.scss";
+@import "layout/user_panel/components/product_new_success.scss";
+@import "layout/user_panel/components/follow-button.scss";
+///Content
+@import "content/private_inbox.scss";
+@import "content/single_private_message.scss";
+@import "content/new_private_message_form.scss";
+@import "content/single_product.scss";
+@import "content/help_center.scss";
+@import "content/payment_validation.scss";
+@import "layout/pagination/custom-pagination";
+@import "content/node.pagalbos_centras";
+// Component
+@import "components/lightbox.scss";
+@import "components/sidebar_checkbox.scss";
+@import "components/view_accordion.scss";
+@import "components/global_styles.scss";
+@import "components/privacy_policy_table.scss";
+// Custom pages
+@import "content/custom_pages/about_us.scss";
+@import "content/custom_pages/duk.scss";
+@import "../../templates/form/products-cart/cart-page/cart-page";
+// -----------------------------------------------------------------------------
+
+
+// Other
+// -----------------------------------------------------------------------------
+@import "content/product-review";
+
+//Swiperjs
+@import "../../node_modules/swiper/swiper.scss";
+@import "../../node_modules/swiper/modules/pagination/pagination.scss";

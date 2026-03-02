@@ -1,0 +1,32 @@
+.success-message-block{
+    width: 700px;
+    margin: 0 auto;
+    .success-message{
+        margin-top: 30px;
+        background-color: $white;
+        box-shadow: 0px 1px 6px #00000045;
+        padding:45px 65px 50px 65px;
+        h1{
+            font-size: 25px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        p{
+            font-size: 13px;
+            color:$black;
+            margin-bottom: 20px;
+        }
+        .success-message-links{
+           a{
+               text-decoration: none;
+               color:$primary;
+               font-size: 14px;
+               font-weight: 700;
+               &:nth-child(1){
+                   margin-right: 15px;
+               }
+           }
+
+        }
+    }
+}

@@ -1,0 +1,11 @@
+.display-ls{
+    @media screen and (max-width:991px) {
+        display: none;
+    }
+}
+
+.display-sm{
+    @media screen and (min-width:991px) {
+        display: none;
+    }
+}

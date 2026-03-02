@@ -1,0 +1,152 @@
+.login-container {
+  width: 100%;
+  display: block;
+  margin: 0 auto;
+  .login-block {
+    width: 100%;
+    flex-direction: row;
+    padding: 25px 50px 45px 50px;
+    border-radius: 3px;
+    box-shadow: 0px 1px 6px #00000045;
+    background: $white;
+    @media screen and (max-width: 991px) {
+      flex-direction: column;
+      max-height: 570px;
+    }
+    @media screen and (max-width: 570px) {
+      max-height: 640px;
+      padding: 25px;
+    }
+    @media screen and (max-width: 420px) {
+      max-height: unset;
+    }
+    h1 {
+      font-size: 20px;
+      font-weight: 900;
+      color: $primary;
+      margin-bottom: 15px;
+    }
+    .login_bar_left {
+      padding-right: 70px;
+      @media screen and (min-width: 991px) {
+        width: 50%;
+      }
+      @media (min-width: 991px) and (max-width: 1080px) {
+        padding-right: 50px;
+      }
+      @media screen and (max-width: 991px) {
+        padding-right: 0px;
+      }
+      label {
+        margin-bottom: 0;
+      }
+      .form-group {
+        margin-bottom: 10px;
+        label {
+          font-weight: 600;
+          font-size: 14px;
+        }
+      }
+      .extra-info {
+        flex-direction: row;
+        margin-bottom: 1rem;
+        @media screen and (max-width: 445px) {
+          flex-direction: column;
+        }
+        .arrow-right {
+          margin-right: 10px;
+          margin-left: 24px;
+          font-size: 18px;
+          color: #2ec4b6;
+          line-height: 26px;
+          @media screen and (max-width: 445px) {
+            display: none;
+          }
+        }
+        .forgot-password {
+          a {
+            text-decoration: none;
+            color: $black;
+            font-weight: 700;
+            font-size: 14px;
+            line-height: 26px;
+          }
+        }
+      }
+      .form-submit {
+        font-size: 14px;
+        width: 159px;
+        margin-top: 15px;
+        @media screen and (max-width: 780px) {
+          width: 100%;
+        }
+      }
+    }
+    .login_bar_right {
+      border-left: 1px solid $primary;
+      padding: 0 45px 0 50px;
+      @media screen and (min-width: 991px) {
+        width: 50%;
+      }
+      @media (min-width: 991px) and (max-width: 1080px) {
+        padding: 0 0px 0 30px;
+      }
+      @media screen and (max-width: 991px) {
+        border: none;
+        margin-top: 40px;
+        padding: 0;
+      }
+      ul {
+        padding-left: 15px;
+        list-style: none;
+        li {
+          margin-bottom: 15px;
+          p {
+            display: inline;
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 22px;
+            span {
+              color: $primary;
+            }
+          }
+        }
+        li::before {
+          content: "\2022";
+          color: #2ec4b6;
+          font-weight: bold;
+          display: inline-block;
+          width: 1em;
+          font-size: 12px;
+          margin-left: -16px;
+          position: relative;
+          top: -2px;
+        }
+      }
+      .help_text {
+        font-size: 12px;
+        margin-top: 30px;
+        font-weight: 600;
+        margin-bottom: 30px;
+      }
+      .btn {
+        width: 100%;
+        font-size: 14px;
+        @media (min-width: 780px) and (max-width: 991px) {
+          width: 50%;
+        }
+      }
+    }
+  }
+  .login-ad {
+    margin: 0 auto;
+    width: 100%;
+    margin-bottom: 40px;
+    margin-top: 10px;
+    display: block;
+    img {
+      height: 100%;
+      width: 100%;
+    }
+  }
+}
